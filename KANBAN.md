@@ -58,8 +58,8 @@ Last updated: 2026-12-22 | Owner: Metis | Constraint: Do not commit, push, or de
 | K-10 | 3D terrain and buildings                            | Pending | —     | Future extrusions; not MVP                                                                   |
 | K-31 | Upload Playwright traces and screenshots on failure | Pending | —     | Artifacts uploaded on e2e failure for faster debugging.                                      |
 | K-32 | Configure Dependabot and dependency review          | Pending | —     | Automated dependency updates + review gate in CI.                                            |
-| K-39 | Theme button matches toolbar styling                | Pending | —     | Corner radius and mint accent treatment match the toolbar. Preserve collapsed filter design. |
-| K-40 | Prevent label occlusion by cleanup panel            | Pending | —     | Neighborhood labels not obscured by cleanup panel.                                           |
+| K-39 | Theme button matches toolbar styling                | Pending | Coeus | Corner radius and mint accent treatment match the toolbar. Preserve collapsed filter design. |
+| K-40 | Prevent label occlusion by cleanup panel            | Pending | Coeus | Neighborhood labels not obscured by cleanup panel.                                           |
 
 ## Definition of Done (P0 + P1)
 

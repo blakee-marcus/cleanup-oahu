@@ -35,6 +35,11 @@ Last updated: 2026-12-22 | Owner: Metis | Constraint: Do not commit, push, or de
 | K-19 | Layer ordering (labels above roads)                                | Done    | Coeus | Target hierarchy: land → land-use → buildings → roads → labels → region overlays.                                                                                                                                                               |
 | K-20 | Airport rendering                                                  | Done    | Coeus | Aerodrome grounds (#D9DCE1) + runway lines (#2A3A4A) added from OpenFreeMap transportation data.                                                                                                                                                |
 | K-21 | Land-use education + park layers                                   | Done    | Coeus | `landuse-education` (#AFBCB4) and `landcover-park` (#849F88) layers added; park distinct from forest.                                                                                                                                           |
+| K-33 | Nighttime vegetation palette                                       | Pending | Coeus | Dedicated dark vegetation colors; replace bright green vegetation in night theme. Suggested: --map-park #263E3B, --map-forest #203532.                                                                                                          |
+| K-34 | Desaturate recreational features                                   | Pending | Coeus | Yellow baseball diamonds resemble interactive markers; mute recreational/sports-field colors. Suggested: --map-recreation #344843, --map-sports-field #40534D, --map-sand #554F43.                                                              |
+| K-35 | Zoom-dependent road labels                                         | Pending | Coeus | Missing street names; introduce road labels at higher zoom levels. Suggested: --map-road-label #B8C3D4 in night theme.                                                                                                                          |
+| K-36 | Lower Mānoa residential contrast                                   | Pending | Coeus | Reduce contrast between residential polygon and surrounding land in night theme. Suggested: --map-residential #253247.                                                                                                                          |
+| K-37 | Highway casing and ramp distinction                                | Pending | Coeus | Improve road casing; distinguish ramps from main highways in night rendering.                                                                                                                                                                   |
 
 ## P1 — CI/CD + backend readiness
 
@@ -48,11 +53,13 @@ Last updated: 2026-12-22 | Owner: Metis | Constraint: Do not commit, push, or de
 
 ## P2
 
-| ID   | Task                                                | Status  | Owner | Notes                                                   |
-| ---- | --------------------------------------------------- | ------- | ----- | ------------------------------------------------------- |
-| K-10 | 3D terrain and buildings                            | Pending | —     | Future extrusions; not MVP                              |
-| K-31 | Upload Playwright traces and screenshots on failure | Pending | —     | Artifacts uploaded on e2e failure for faster debugging. |
-| K-32 | Configure Dependabot and dependency review          | Pending | —     | Automated dependency updates + review gate in CI.       |
+| ID   | Task                                                | Status  | Owner | Notes                                                                                        |
+| ---- | --------------------------------------------------- | ------- | ----- | -------------------------------------------------------------------------------------------- |
+| K-10 | 3D terrain and buildings                            | Pending | —     | Future extrusions; not MVP                                                                   |
+| K-31 | Upload Playwright traces and screenshots on failure | Pending | —     | Artifacts uploaded on e2e failure for faster debugging.                                      |
+| K-32 | Configure Dependabot and dependency review          | Pending | —     | Automated dependency updates + review gate in CI.                                            |
+| K-39 | Theme button matches toolbar styling                | Pending | —     | Corner radius and mint accent treatment match the toolbar. Preserve collapsed filter design. |
+| K-40 | Prevent label occlusion by cleanup panel            | Pending | —     | Neighborhood labels not obscured by cleanup panel.                                           |
 
 ## Definition of Done (P0 + P1)
 

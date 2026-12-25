@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MapCanvas } from "@/components/map/map-canvas";
 import { getMapStyleUrl } from "@/lib/env";
 import {
@@ -73,22 +73,43 @@ const ExplorationPanel = ({
  * preserved across swaps.
  */
 export function MapShell({ styleUrl }: MapShellProps = {}) {
-  // The lazy preference read preserves a valid saved choice in the browser.
-  // Map markup is theme-independent during hydration; the resolved palette is
-  // applied to MapLibre after its style loads.
-  const [preference, setPreference] =
-    useState<ThemePreference>(getThemePreference);
+  // Hardcode "auto" as the initial preference so the server and client render
+  // identical markup during hydration. localStorage is read after mount in the
+  // effect below, avoiding hydration mismatches when a saved preference exists.
+  const [preference, setPreference] = useState<ThemePreference>("auto");
   const [themeClock, setThemeClock] = useState(0);
   const [categories, setCategories] =
     useState<Record<string, boolean>>(DEFAULT_CATEGORIES);
+  const hasHydrated = useRef(false);
   const resolvedStyleUrl = styleUrl ?? getMapStyleUrl();
   const theme: ResolvedTheme = resolveTheme(preference, new Date(themeClock));
 
   // Sync preference to localStorage once it has been set.
+  // Skips the initial mount so the hardcoded "auto" doesn't overwrite a saved
+  // preference from localStorage on reload.
   useEffect(() => {
+    if (!hasHydrated.current) {
+      hasHydrated.current = true;
+      return;
+    }
     if (typeof window !== "undefined") {
       setThemePreference(preference);
     }
+  }, [preference]);
+
+  // Hydrate the saved theme preference from localStorage after mount.
+  // Deferred via setTimeout so the state update isn't synchronous within the
+  // effect body (which React flags as a cascading-render anti-pattern).
+  // Running this during the initial render would diverge from server output
+  // and cause a hydration mismatch.
+  useEffect(() => {
+    const timeoutId = setTimeout(() => {
+      const saved = getThemePreference();
+      if (saved !== preference) {
+        setPreference(saved);
+      }
+    }, 0);
+    return () => clearTimeout(timeoutId);
   }, [preference]);
 
   // Periodic auto theme re-resolution for "auto" preference.

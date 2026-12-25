@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Oʻahu Map
 
-## Getting Started
+Explore Oʻahu through an interactive island map — a visually distinctive, game-inspired interface built with Next.js, TypeScript, Tailwind CSS, and MapLibre GL JS.
 
-First, run the development server:
+## Tech stack
+
+| Technology                     | Purpose                              |
+| ------------------------------ | ------------------------------------ |
+| Next.js 16                     | Application framework (App Router)   |
+| React 19                       | Component architecture               |
+| TypeScript                     | Type safety                          |
+| Tailwind CSS v4                | Styling and design tokens            |
+| MapLibre GL JS                 | Geographic rendering                 |
+| GraphQL + SQLite + bcrypt      | API, persistence, and authentication |
+| @phosphor-icons/react          | Interface iconography                |
+| Zod                            | Runtime configuration validation     |
+| @vercel/speed-insights         | Performance monitoring               |
+| Vitest + Playwright + axe-core | Testing and accessibility            |
+
+## Getting started
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command                | Description                          |
+| ---------------------- | ------------------------------------ |
+| `npm run dev`          | Start development server (Turbopack) |
+| `npm run build`        | Production build                     |
+| `npm run start`        | Start production server              |
+| `npm run lint`         | ESLint                               |
+| `npm run typecheck`    | TypeScript type checking             |
+| `npm run format`       | Prettier format                      |
+| `npm run format:check` | Prettier check                       |
+| `npm run test`         | Vitest unit tests                    |
+| `npm run test:e2e`     | Playwright end-to-end tests          |
+| `npm run test:e2e:ui`  | Playwright interactive test UI       |
+| `npm run auth:migrate` | Apply authentication DB migrations   |
+| `npm run check`        | Lint + typecheck + format + tests    |
 
-## Learn More
+## Current scope
 
-To learn more about Next.js, take a look at the following resources:
+The first commit establishes the project foundation and a functional map homepage:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Full-viewport dark-styled map of Oʻahu
+- Zoom, pan, recenter, and orientation reset controls
+- Loading and error states
+- Responsive layout with mobile safe areas
+- Reduced-motion support
+- Accessibility-tested controls
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The backend foundation now includes GraphQL account sign-up, login, logout, password recovery, password-confirmed account deletion, and current-user identity with migration-managed local persistence and HTTP-only sessions. Recovery delivery is provider-neutral and intentionally inactive until a production email provider is approved. See [`docs/authentication.md`](docs/authentication.md) for operations, lifecycle retention, environment variables, migrations, threat assumptions, and production requirements.
 
-## Deploy on Vercel
+Deferred: custom region boundaries, 3D terrain, extruded buildings, cleanup marker workflows, community issue UI, production email-provider activation, and production database provisioning.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+See `docs/` for architecture, design guidelines, and map data documentation.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+Configured for Vercel (Next.js framework preset, Node 24, production branch `main`, preview deployments enabled). Connect the GitHub repository to Vercel and set `NEXT_PUBLIC_MAP_STYLE_URL` as a public environment variable.
+
+## License
+
+UNLICENSED — private project.

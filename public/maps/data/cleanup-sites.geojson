@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "description": "Cleanup sites around Oʻahu for the cleanup-oahu application",
+    "attribution": "© cleanup-oahu local data"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "site-honolulu-harbor",
+      "properties": {
+        "name": "Honolulu Harbor",
+        "category": "general",
+        "description": "General waste cleanup at harbor",
+        "icon_image": "cleanup-general-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.88, 21.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-waikiki-beach",
+      "properties": {
+        "name": "Waikiki Beach",
+        "category": "plastics",
+        "description": "Plastic waste cleanup from beach",
+        "icon_image": "cleanup-plastics-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.83, 21.27]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-kahala-residential",
+      "properties": {
+        "name": "Kahala Residential Area",
+        "category": "general",
+        "description": "General waste cleanup residential area",
+        "icon_image": "cleanup-general-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.72, 21.25]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-makiki-stream",
+      "properties": {
+        "name": "Makiki Stream",
+        "category": "organic",
+        "description": "Organic waste cleanup from stream",
+        "icon_image": "cleanup-organic-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.88, 21.31]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-manoa-valley",
+      "properties": {
+        "name": "Mana Valley",
+        "category": "recyclables",
+        "description": "Recyclables collection from neighborhood",
+        "icon_image": "cleanup-recyclables-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.92, 21.33]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-kalihi-field",
+      "properties": {
+        "name": "Kalihi Field",
+        "category": "hazardous",
+        "description": "Hazardous material cleanup from field",
+        "icon_image": "cleanup-hazardous-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.9, 21.34]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-mauka-aloa",
+      "properties": {
+        "name": "Mauka Aoloa",
+        "category": "plastics",
+        "description": "Plastic waste cleanup from park",
+        "icon_image": "cleanup-plastics-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.85, 21.4]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-lalamilo",
+      "properties": {
+        "name": "Lalamilo",
+        "category": "general",
+        "description": "General waste cleanup from coastal area",
+        "icon_image": "cleanup-general-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.88, 21.2]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-koko-head",
+      "properties": {
+        "name": "Koko Head Crater",
+        "category": "recyclables",
+        "description": "Recyclables collection from hiking area",
+        "icon_image": "cleanup-recyclables-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.78, 21.29]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "site-windward-coast",
+      "properties": {
+        "name": "Windward Coast",
+        "category": "organic",
+        "description": "Organic waste from coastal cleanup",
+        "icon_image": "cleanup-organic-15",
+        "icon_rotate": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-157.95, 21.45]
+      }
+    }
+  ]
+}

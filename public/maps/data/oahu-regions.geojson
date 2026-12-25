@@ -1,0 +1,365 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Downtown Honolulu",
+        "name:en": "Downtown Honolulu",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.87, 21.3],
+            [-157.86, 21.31],
+            [-157.85, 21.31],
+            [-157.85, 21.3],
+            [-157.87, 21.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waikiki",
+        "name:en": "Waikiki",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.83, 21.27],
+            [-157.82, 21.27],
+            [-157.82, 21.26],
+            [-157.83, 21.26],
+            [-157.83, 21.27]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kaimuki",
+        "name:en": "Kaimuki",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.8, 21.3],
+            [-157.79, 21.3],
+            [-157.79, 21.29],
+            [-157.8, 21.29],
+            [-157.8, 21.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manoa",
+        "name:en": "Manoa",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.78, 21.33],
+            [-157.77, 21.33],
+            [-157.77, 21.32],
+            [-157.78, 21.32],
+            [-157.78, 21.33]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ala Moana",
+        "name:en": "Ala Moana",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.88, 21.3],
+            [-157.87, 21.3],
+            [-157.87, 21.29],
+            [-157.88, 21.29],
+            [-157.88, 21.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "McCully-Malama",
+        "name:en": "McCully-Malama",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.76, 21.31],
+            [-157.75, 21.31],
+            [-157.75, 21.3],
+            [-157.76, 21.3],
+            [-157.76, 21.31]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nuuanu",
+        "name:en": "Nuuanu",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.81, 21.32],
+            [-157.8, 21.32],
+            [-157.8, 21.31],
+            [-157.81, 21.31],
+            [-157.81, 21.32]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kalihi",
+        "name:en": "Kalihi",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.9, 21.33],
+            [-157.89, 21.33],
+            [-157.89, 21.32],
+            [-157.9, 21.32],
+            [-157.9, 21.33]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palama",
+        "name:en": "Palama",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.88, 21.34],
+            [-157.87, 21.34],
+            [-157.87, 21.33],
+            [-157.88, 21.33],
+            [-157.88, 21.34]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salt Lake",
+        "name:en": "Salt Lake",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.87, 21.32],
+            [-157.86, 21.32],
+            [-157.86, 21.31],
+            [-157.87, 21.31],
+            [-157.87, 21.32]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ewa",
+        "name:en": "Ewa",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.0, 21.28],
+            [-157.99, 21.28],
+            [-157.99, 21.27],
+            [-158.0, 21.27],
+            [-158.0, 21.28]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kapolei",
+        "name:en": "Kapolei",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.03, 21.25],
+            [-158.02, 21.25],
+            [-158.02, 21.24],
+            [-158.03, 21.24],
+            [-158.03, 21.25]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mililani",
+        "name:en": "Mililani",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.0, 21.38],
+            [-157.99, 21.38],
+            [-157.99, 21.37],
+            [-158.0, 21.37],
+            [-158.0, 21.38]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wahiawa",
+        "name:en": "Wahiawa",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.02, 21.42],
+            [-158.01, 21.42],
+            [-158.01, 21.41],
+            [-158.02, 21.41],
+            [-158.02, 21.42]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kakaako",
+        "name:en": "Kakaako",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.86, 21.3],
+            [-157.85, 21.3],
+            [-157.85, 21.29],
+            [-157.86, 21.29],
+            [-157.86, 21.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Shore",
+        "name:en": "North Shore",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.05, 21.6],
+            [-158.04, 21.6],
+            [-158.04, 21.59],
+            [-158.05, 21.59],
+            [-158.05, 21.6]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Windward Oahu",
+        "name:en": "Windward Oahu",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-157.8, 21.45],
+            [-157.79, 21.45],
+            [-157.79, 21.44],
+            [-157.8, 21.44],
+            [-157.8, 21.45]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "West Oahu",
+        "name:en": "West Oahu",
+        "class": "region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-158.0, 21.35],
+            [-157.99, 21.35],
+            [-157.99, 21.34],
+            [-158.0, 21.34],
+            [-158.0, 21.35]
+          ]
+        ]
+      }
+    }
+  ]
+}
